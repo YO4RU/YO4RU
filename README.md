@@ -37,7 +37,7 @@ I'm an independent developer from Egypt interested in turning ideas into practic
 
 I enjoy understanding how things work, connecting different services, solving problems, and shaping small ideas into projects people can actually use.
 
-I'm still learning, still experimenting, and still improving. I don't present myself as an expert in everything. This profile is a record of that process — the things I build, the skills I develop, and the lessons I collect along the way.
+I'm still learning, still experimenting, and still improving. I don't present myself as an expert in everything. This profile is a record of that process — the things I build, the skills I develop, and the direction I want to grow in.
 
 > **My mindset:** Build with purpose. Learn from mistakes. Improve with every version.
 
